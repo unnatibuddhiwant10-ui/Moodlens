@@ -1,4 +1,8 @@
-node_modules/
-venv/
+.venv/
 __pycache__/
-.env
+*.pyc
+
+data/app.db
+data/uploads/
+
+.streamlit/secrets.toml
